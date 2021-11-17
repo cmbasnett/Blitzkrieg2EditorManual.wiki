@@ -521,3 +521,286 @@ Having put the required number of the control points, you can change its contour
 The third type of the lakes objects are islands.
 
 [[/images/image-073.jpg]]
+
+They are placed in the same way as the lakes, but only on the lakes surfaces. The islands are created counter-clockwise (with the coastline outside), in contrast to the lakes.
+
+[[/images/image-074.jpg]]
+
+The islands created correctly have a coastline washed by surf.
+
+> Important Note: When creating clockwise the islands will have the incorrect, steep shore without any surf.
+
+If you want to create hills in the midst of a lake or a swamp, you would better create an island first and then create a hill on its surface. _One of the characteristic features of the islands is that you can compute a surf for them_.
+
+> Information: You can change the width of the coastline and the contour of the lake. You can place islands on the lakes surface. 
+
+## Placing a coastline
+A coastline has only one form and is used for marking the seaside, the coast of the ocean or a big lake when the map design needs it, when troops landing/reinforcements arrivals on the water or taking part in the operations of the above-water ships are planned. 
+
+The start and intermediate points for the coastline must be put clockwise, so that the coast can take the shape of the coastline, but not a circle like a lake. Accordingly – the beginning and the ending of the coastline must be located beyond the map
+
+[[/images/image-075.jpg]]
+
+When placing a coastline, remember, that its position define the position of the water to be placed. In the picture the place of the future sea is indicated with an arrow. It corresponds to the position of the green contour, which shows where the coastline will be placed. 
+
+[[/images/image-076.jpg]]
+
+Note, that after creating a coastline on the water surface, there are surfs moving in the same direction.  They’re react at the wind force and wind direction, set in the map‘s properties. (See the section Map’s properties settings) 
+
+> When creating a coast, you can modify the coastline. On the surface of the coastal waters there will be white surfs, indicating wind direction.
+
+# Setting placed VSO
+Setting and modifying VSO, already placed on the map, can be accomplished in three different ways, depending on the number of points, which are affected by your actions. They are **Single Point**, **Multi Points**, and **All Points**.
+
+[[/images/image-077.jpg]] |
+--------------------------|
+(point 1 is moved)        |
+
+**When modifying a VSO on one point**, your actions affect only one point and vectors, connecting this point with the next ones.
+
+[[/images/image-078.jpg]]
+
+As you can see in the picture, after point 1 having been moved, points 2 and 3 are on the same place. The whole VSO contour changes in accordance with point 1.
+
+[[/images/image-079.jpg]]
+
+**When modifying a VSO on several points**, your actions affect the points located next to the chosen. For example, for the rivers it means that you will affect all the end of the river, etc. It allows to achieve better flow of the lines when working with the object’s model.
+
+[[/images/image-080.jpg]]
+
+As you can see in the picture all the points after the one being moved also moved. The VSO contour also changed accordingly.
+
+[[/images/image-081.jpg]]
+
+**When modifying a VSO on all the points**, you either move all points of the same type or move the whole object (if you move the red points). Therefore, if you want to move the VSO object, which has already been created on the map, switch on the mode of working with all the points (All points). 
+
+[[/images/image-082.jpg]]
+
+As you can see in the picture, despite the fact that the user moves only point 1, all the other points move synchronously in the same way.
+
+When creating a VSO you can use the special value fields, located just above the objects filter, to set such parameters as Width and Opacity.
+
+***
+
+The field **Width** indicates the value for the green contour. Accordingly, this value changes, when you move the green control points away. 
+ 
+For example, if you want to change the width of the river, choose the mode of working with the points (with one, several or all at once) and pull on of the green control points in one or the other direction. You will see, that the value in the field Width changes. 
+ 
+When it is necessary, you can set the required width of the VSO in the field Width before placing it on the map. For that enter the value in the field Width and press Enter. After that the VSO, which is being placed, will be set for this width. 
+
+The field **Opacity** indicates the value of opacity for the selected part of the VSO. To find out, what value is set for the selected part of the VSO, click the appropriate green control point.
+
+The roads’ opacity allows to join several roads or imitate the effect of the old road. The rivers’ opacity allows to create an effect of the shallow water on the certain parts of the river or along all the river. 
+
+To change the opacity value for the selected pat or for the whole object, choose the mode of working with control points (one, several or all) and, having chosen the green point, pull up or down (in the same way as you changed the cliff’s height). You will see that the opacity value in the field will change. Press Enter to confirm the changes.
+
+> Notice – there are two more settings on the same tab VSO: Predefined Stats and Custom Stats. In the present version of the editor these parameters are off and using them does not change anything.
+
+# Map objects
+
+When creating maps in B2 map editor one of the main stages is placing different **Map Objects** on the map. 
+
+In B2 **Map Objects** there are all types of ground, above-water and air units, buildings and constructions; all kinds of flora; different environment objects; and also the special group, including Bridges, Fences, Entrenchments, Mines & Spots. 
+ 
+For placing objects on the new map or the map created earlier choose the mode of working with the objects. For that in the section **Objects** of **Tools Window** choose the tab **Objects**. The editor will start to work with the objects.
+
+> If you have difficulty in finding the window or the bar in the editor – try switching it in the View menu.
+
+[[/images/image-083.png]]
+
+When placing objects it is often necessary to check parameters or execute the additional settings of the object. To open the list of the object’s parameters press Enter when the object is selected or press the icon on the Toolbar.
+
+# Placing objects on the map
+
+Almost every object, being placed on the map, has two control points. On is in the central part of the object and is used for moving the object on the map or up/down (for the objects which can be moved up or down), the second one is on the border of the object’s selection circle and is used for orienting and turning the object around. 
+
+Almost all Map Objects, especially different units, must be placed on the map only when the player, they will belong to, is defined. 
+
+It is not correct to define the player when placing Map Objects on the map, as it can result in mess, and everything will have to be done again. Or you will have to change the Player, whom this object belong to, manually.
+
+## Choosing the player (side)
+In the window opened you should choose the Player, whom these objects will belong to.
+
+[[/images/image-084.jpg]]
+
+Choose the player in the jump-menu. After that all the objects, you will place on the map, will refer (belong) to this player.
+
+[[/images/image-085.jpg]]
+
+Check, which player this object belongs to, looking in the object’s properties (pressing <kbd>Enter</kbd> when the object is selected or the corresponding command on the Toolbar). 
+
+## Choosing the type of the objects
+Choose the type of the objects, which you are going to place on the map. Choose the jump-menu Filter.
+
+[[/images/image-086.jpg]]
+
+The list of objects in the jump-menu is divided into MechUnits, Squads, Buildings, Flora, Objects and Other. The Others include Bridges, Fences, Entrenchments, Mines and Spots.
+
+> You can choose the way the objects are represented in the list. For that right-click on any object in the list. In the menu displayed choose the List or Thumbnails.
+
+## Choosing the method of orienting objects
+
+Before placing the objects on the map, you should establish the method of orienting the 
+objects (direction, where the front side of the object will face). 
+
+[[/images/image-087.jpg]]
+
+There are two ways of orienting the objects – **Random** and **Fixed**.
+
+If the random orienting is chosen, the editor will orient this object randomly. The Field Degree shows the orientation of the next object to be placed on the map.
+
+When orienting is fixed, the player set direction to one of the objects already set on the map and switch the orientation mode (the orientation is displayed in the field Degree). The orientation of this object is saved, and all the following objects placed on the map will be oriented in the same direction.
+
+> Orienting parameters affect all the objects which will be placed on the map after choosing the method. In is very convenient when the mechunits and squads placed on the map are of one group. 
+
+To indicate the fixed orientation of the object, choose the item **Fixed**.
+
+## Placing Map Objects on the map
+
+[[/images/image-088.jpg]]
+
+n the list of the chosen type of objects left-click on the object to select it. The cursor will take the shape of the object being placed. As you can see in the picture, the circle around the object to be placed is red.
+
+Choose the place for placing this objects and left-click on it. To stop placing the object – right-click.
+
+[[/images/image-089.jpg]]
+
+The circle around the object, which has been placed on the map, is green.
+
+> To place the object on the map in a correct way you can using the mode of representing sectors and fire ranges. To activate this mode choose the item Draw Shoot Areas in the Tools menu.
+
+The objects which have been placed on the map, especially units, must have extra settings of some parameters. (for details see below, Section Objects Parameters) 
+
+## Placing Bridges, Fences and Entrenchments
+There are three types of Map Objects, whose placing on the map differ from the others – Bridges, Fences and Entrenchments.  These types of objects do not the fixed length, so when being placed on the map the user should define their length with extra parameters. 
+
+To place such object on the map choose it in the list of objects. At that the contour of the object will not appear on the map unlike the other Map Objects.
+
+[[/images/image-090.jpg]]
+
+Indicate the start point – where the object will begin from. The arrow shows the supposed direction, where the bridge will stretch.
+
+[[/images/image-091.jpg]]
+
+Then point the final point, which will define the length of the object. 
+
+[[/images/image-092.jpg]]
+
+And press <kbd>Enter</kbd> to create the bridge. 
+
+[[/images/image-093.jpg]]
+
+Putting intermediate points, when Fences and Entrenchments are being placed, you can change the direction of the next section 
+
+For completing Bridges and Fences just indicate the final point. For completing Entrenchments press Enter. 
+
+The Bridge placed on the map requires adjustment of the height for the terrain. (for details see below)
+
+# Objects on the map
+All objects placed on the map can be oriented or moved on the map both individually and in the group. Also you can change the height of their position on the map. (for details see below) 
+
+For the further actions with the object on the map left-click on it to select it.
+
+[[/images/image-094.jpg]]
+
+The circle around the object’s centre will appear with two control points (1 and 2) and an 
+indicator of the direction (3). 
+
+## Moving the placed objects
+
+For moving one object: Press and hold LMB on the control point in the center (point 1 on the previous picture) of the circle of the selected object and drag it to any place on the map. When being moved the object keeps orientation, set during placing it.  
+
+For moving a group of objects: Select the group of objects with the frame or Shift + LMB (selection of the objects is similar to the selection of the units in the game B2). Press and hold LMB on the control point in the center of the circle of the selected group and drag the group to any place on the map. When being moved the group of objects keeps their position regarding each other and fixed orientation.
+
+## Orientation of the objects placed on the map
+
+For changing orientation of one object: Press and hold LMB on the control point, located on the crossing of the direction indicator and the circle (point 2 on the previous picture) . Holding LMB drag the direction indicator to the side you want. Now the selected object is oriented according to the direction indicator. 
+
+For changing orientation of the group of objects: Select the group of objects. Press and hold LMB on the control point, located on the crossing of the direction indicator and the circle. Holding LMB drag the direction indicator to the side you want. Now the selected group of objects will turn around the relative centre of the group according to the direction indicator. It is comfortable, if you want to orient a group of forces or artillery position to the other direction.
+
+## Changing the height of the objects placement
+
+Some objects will require extra settings height of their placement on the map. First of all, it relates to the bridges, but also it can be applied to air forces and other objects, which you want, for example, to sink in the ground.
+
+[[/images/image-095.jpg]]
+
+To change the placement of the height press right-click on the central control point of the object and pull up or down. 
+
+[[/images/image-096.jpg]]
+
+To leave the height of the object with the height fixed just pull it down.
+
+> Important Note: All objects, except air forces cannot be placed above the surface of the map. When you are trying to raise them, all the objects will tend to descend on the surface of the map as soon as the user releases them. 
+
+Units cannot be sunk in the ground. Even if in the map editor all unit or half of it is in the ground, in the game it will be on the surface of the map.
+
+## Placing units in the other objects (Link Objects)
+
+It often happens that when you are placing objects, you need to place, for example, an infantry squad in the entrenchment, truck or building or to link a cannon and a track. For that Linking objects is used. 
+
+[[/images/image-097.jpg]]
+
+To link objects select an infantry squad and, pressing and holding a key Shift drag it to the object, you want link it with. 
+
+[[/images/image-098.jpg]]
+
+After that an orange line linking them appears. 
+
+[[/images/image-099.png]]
+
+`LinkID` of the object, which the first object is linked to, is displayed in the objects properties in the field `LinkWith`.
+
+[[/images/image-100.jpg]] |
+--------------------------|
+Linked object in the map editor (left) and in the game (right) |
+
+At the same time the infantry squad will not enter the building, as we want, but when loading this map in the game, this squad will be in the fixed building. Accordingly, the linked cannon and a track will appear linked in the game.
+
+# Objects parameters
+Every object in the game has a range of parameters available in its Properties. To open object’s properties, press Enter when the object is selected or press the icon on the Toolbar. 
+
+On the information panel the list of properties of this object will be displayed. To change one of parameters double left-click in the column Value.
+
+[[/images/image-101.png]]
+
+From the parameters the most important ones are: 
+
+## `Player`
+Indicates the player, whom the object (unit) belong to. You can change the belonging with the value of the field in the column Value.
+
+## `ScriptID`
+`ScriptID` is given, as a rule, to the different units or groups of units.
+
+Assigning `ScriptID` is needed for its usage (and the unit/group of units corresponding to it) in the mission script. If the value is -1, it means that this object has no `ScriptID` and it cannot be used in the script.
+
+[[/images/image-102.png]]
+
+### Assigning ScriptID
+For assigning ScriptID to the single object: switch the editor to the working with objects mode. Select the object and press Enter on the keyboard or the icon on the Toolbar. You will see the window with extra object’s parameters on the information bar.  
+
+Find the row `ScriptID`. If the object is not given an ID, you will see the value `-1`. To give the object an ID double left-click in the column `Value` and enter the value. It is recommended to avoid value `0` because of the peculiarities of LUA language. 
+
+You can use this script in the mission script in future. 
+
+For assigning ID to the group of objects: Select the group of objects and press <kbd>Enter</kbd> on the keyboard. On the information bar the window with extra parameters of the group of objects will open. **ATTENTION! In case when the information on the group of objects is presented, only the SAME parameters of all objects in the group have the digital values.** If the value is substituted with the ellipsis – not all objects in the group have this parameter identical. In this case you CANNOT change this parameter for the group of objects. 
+
+If you assign ID for the group of objects, all objects in the group must have the identical `ScriptID` value, so that you could change it.
+
+## `HP`
+This parameter indicates the coefficient of the start margin of safety/health of the object. The value 1 corresponds to 100%. For changing it enter the coefficient different from 1. For example – 0.4 (corresponds to 40%). 
+
+Changing the start margin of safety/health is used when you want to give the object or the unit the effect of damage or neglect. 
+
+At that if you just put the value 0, the object will get on the map in totally disabled state and will not be able to function (it refers to mechunits and buildings). 
+ 
+> Important Note: Bridges are worth mentioning – when changing this value, their margin of safety is not changed. Damaging bridges is possible with the help of the script and the corresponding function. 
+
+For changing this parameter switch to the object’s properties and double click in the column `Value` of the `HP` parameter.
+
+## `LinkID`
+When placing any object on the map the editor gives it `LinkID` automatically – a special identifier, which is used for linking objects. 
+
+## `LinkWith `
+Used when you want to link this object with the other. For example, when linking a cannon and a track, placing infantry into the entrenchments, creating reinforcement as paratroopers on the aircraft, etc. 
+
+You should enter the value of the field `LinkID` of the object, you would like to link this object with. The linking logics should be kept – you should link the infantry with the entrenchment, but not vice versa. 
