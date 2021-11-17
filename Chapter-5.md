@@ -143,3 +143,101 @@ In B2 game all units store the experience. After completing the mission the expe
 For example, if you create a reinforcement and specified its type as LIGHT TANKS, but included assault infantry squads, all experience got by this infantry will be accounted to the type light tanks. As this method is not correct, it is recommended to set up correspondence between the reinforcement’s type and their staff.
 
 > If the unit is on the map initially, the experience saved will also be given to the corresponding reinforcements type. The correspondence table is available in `AIGameConsts`.
+
+[[/images/image-112.png]]
+
+To choose the reinforcements type – left-click in the column value for the `Type` parameter and choose the type needed in the list-box.
+
+> There are 21 reinforcements types in the game
+
+>Important Note: Changing the following parameters is recommended only for creating MODs (**IconTexture, LocalizedNameFileRef, TooltipFileRef, LocalizedDescFileRef**)
+
+[[/images/image-113.png]]
+
+If you are working with the reinforcement just created, it is necessary to add as many entries in this field, as many units you are planning to include in this reinforcement
+
+## Setting reinforcement units parameters (in the field Entries)
+
+[[/images/image-114.png]]
+
+### `MechUnit`
+This field is used for the mechunits – armored units, artillery, air forces etc. – you should identify the unit in the line.
+### `Squad`
+Identify the infantry squad in this field.
+> Important note: you cannot identify a mechunit and an infantry unit in one Entry simultaneously!
+### `LinkIndex`
+In the case, when the units staff includes units, acting together or depending on each other (for example, artillery, needing to be towed, or paratroopers, needing to be transported), you should identify `LinkID`, which value must be entered in the field `LinkWith` of the unit, which is dependent on this one. In case, when the value of this field is `-1`, linking is not possible.
+### `LinkWith`
+You should enter the value of the parameter `LinkIndex` of the unit, to which you want to link the current unit. If the value in this field is `-1`, linking is not possible.
+
+[[/images/image-114.png]]
+
+In the picture you can see two units, one is linked to the other (the value of the field `LinkWith` of one unit is equal to the value in the field `LinkIndex` of the second one). 
+
+## Defining the number of reinforcements calls
+
+[[/images/image-115.png]]
+
+To appoint the number of available reinforcements calls, find the line `ReinforcementsCalls` in the map properties and set the value you want.
+
+## Recycle Time Coefficient
+
+Setting the `RecycleTimeCoefficient` you can vary the recycle time of the next reinforcements call after processing the previous call.
+
+For every reinforcements type there is a defined recycle time of the next reinforcements call.
+
+By default the field `RecycleTimeCoefficient` has the value `1`. It means that recycle time of the reinforcements call for this player is 100% of the time fixed by developers. If this parameter is equal to `0.4`, accordingly, the reinforcements recycle time for this player will be 40 %, (i.e., 2.5 times faster).
+
+## Reinforcement Points
+
+To give the player the possibility to call reinforcements, at least one reinforcement point must be shown on the map.
+
+During the game all reinforcements called arrive through the _nearest available reinforcement point_. 
+
+> For calling reinforcements on the map there must be one reinforcement point at the minimum
+
+## Placing reinforcement points on the map
+
+For placing reinforcement points on the map switch to the section Gameplay in the Tools Window and open the tab Reinforcement Points.
+
+Reinforcement Points are unique for every player (side), so make sure, that you have chosen the desired side when placing reinforcement points.
+
+[[/images/image-116.png]]
+
+To add a reinforcement point on the map, press the button Add to the left of the player’s options field.
+
+[[/images/image-117.png]]
+
+The reinforcement point will be displayed on the map automatically. The picture shows that the new reinforcement point was added to the list (point 2), at that in the field Deploy template there is no appointed template of reinforcement call in this point.
+
+[[/images/image-118.png]]
+
+The reinforcement point is the circle of a small diameter with one control point (point 1 in the center), which defines the reinforcement point coordinates, a vector of orienting datum line y of the deployment template (point 2)  and a special airforces respawn point (point 3), which is connected with this reinforcement point, but can be placed at any distance from it.
+
+The reinforcement point center (the control point in the center) is the origin of coordinates for the deployment template of the reinforcement called. I.e. the reinforcement point center will be the zero coordinates for the deployment template. (for the details of the deployment template parameters see below)
+
+In most cases, especially on the multiplayer maps, reinforcement points are linked with key buildings. About linking reinforcement points and key buildings see below.
+
+## Reinforcement point parameters
+
+Besides parameters described above, every reinforcement point has such characteristics as Deployment template, attribute to the player and Typed Template. 
+
+The most important of them are the Deployment template and the Attribute to the player.
+
+## Deployment Template
+
+Using deployment template you can set any units formation in the reinforcement called.
+
+For example, when the reinforcement called appears on the road, and it is needed that the units form a column to be adequate for moving along this road. The opposite example, when the reinforcement called must march in deployed formation on the open area.
+
+[[/images/image-119.png]]
+
+To set the deployment template for the reinforcement point choose the point in the list of the points already deployed on the map and press the button Deploy Template.
+
+[[/images/image-120.png]]
+
+In the list displayed choose Common DeployTemplate and press OK. In most cases assigning the other or additional Deploy Templates are not required.
+
+However, if you want to appoint the deploy template separately, use the function Typed Template (see below).
+
+[[/images/image-119.png]]
