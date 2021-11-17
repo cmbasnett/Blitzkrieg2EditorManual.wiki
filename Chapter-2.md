@@ -122,3 +122,136 @@ Customize | Customize toolbars.
 The command “Show the selected object properties” (equivalent to pressing the key Enter) is available only in the toolbar and marked with the icon shown. 
 
 [[/images/image-011.png]]
+
+# Tools
+The main tools necessary for creating maps and missions are in Tools Window. If you cannot find Tools Window after running the map editor – try to run it with the help of the menu View or the icon on Toolbar. 
+
+[[/images/image-012.png]]
+
+Tools Window includes several main sections with the tools grouped as: 
+
+## Terrain
+The tools section for working with the terrain. 
+
+[[/images/image-013.png]]
+
+The tab **Terrain** includes tools changing heights on the map and patterning certain textures types on the surface parts (for details see Chapter 4-05-2 Preparing the terrain of the map ).
+
+[[/images/image-014.png]]
+
+The tab **Fields** allows to create a lot of different automatically generated fields with the patterns available (for details see Chapter 4-05-5 Fields ).
+
+## Objects
+The tools section for placing common objects or units and terrain objects (VSO) on the map. 
+
+[[/images/image-015.png]]
+
+The tab **Objects** allows to place all map objects, which do not require additional setting of the shape and etc., on the map – i.e. all unites types, buildings, fortifications, bridges, simple objects, flora etc. (for details see Chapter 4-10 Placing objects on the map ). Within this manual, they are called map objects for convenience. 
+
+[[/images/image-016.png]]
+
+Terrain objects tab allow to place Terrain objects – the main landscape modifiers in Blitzkrieg 2. Terrain objects are also called Vector Stripe Objects or VSO - i.e. objects, whose shape and some parameters require additional configuration, when being placed on the map: rivers, roads, lakes, cliffs  and a coast (for details see Chapter 4-07 Placing terrain objects). 
+
+## Gameplay
+The tools section for setting Reinforcement Points, Start Cameras, AI General and Unit Start Commands.
+
+[[/images/image-017.png]]
+
+The tab **Reinforcement Points** allows to place and set the reinforcements points  (for details see Chapter 5-05-5 Reinforcement points ).
+
+[[/images/image-018.png]]
+
+The tab **Start Cameras** is necessary for placing start cameras on the map – coordinates and positions, in which players of the different sides (teams) will start the game  (for details see Chapter 5-03-1 Setting  Start Cameras ).
+
+[[/images/image-019.png]]
+
+The tab **AI General** allows to set the computer opponents’ (called AI General) actions and attention zones (used for designing singleplayer missions)  (for details see Chapter 5-08 – AI General ). 
+
+[[/images/image-020.png]]
+
+The tab **Unit Start Commands** allows to assign the starting commands to the units on the map – i.e. commands, which will be executed by these units immediately after starting the mission (used, mainly, when designing singleplayer missions)  (for details see Chapter 5-07 - Unit Start Commands ).
+
+## Script
+The tools section for placing and setting Script Areas and Script Movies on the game’s engine.
+
+[[/images/image-021.png]]
+
+The tab **Script Areas** allows to place the certain areas on the map, which will be used afterwards when scripting missions (used, mainly, when designing singleplayer missions)  (for details see Chapter 5-14 Script Areas ).
+
+[[/images/image-022.png]]
+
+The tab Script Movies allows to create a script movie on the game's engine. Switching to this tab opens the special keyframes editor and camera’s positions, where the user can set the keyframe sequence and set the position and orientation of the camera in every keyframe  (for details see Chapter 6-06 Script Movie ). 
+
+# Setting Interface
+What is comfortable when working with a program is individual for every user. So, in Blitzkrieg 2 map editor every user can set the view, the size and position of all main windows (Selection Property, Game Database, Minimap, Tools and Log) according to his preferences.
+
+To change the position of the window – point the cursor at the two stripes at the top. 
+
+[[/images/image-023.png]]
+
+Pressing and holding LMB drag the window to any convenient place of the editor workspace. When approaching the borders of the workspace the window will stick to it taking the optimal form. 
+
+[[/images/image-024.png]]
+
+And when moving away from the borders of the workspace there will be the separate window. 
+ 
+To change the sizes of the window pull one of the borders to any direction. 
+ 
+Besides, you can maximize / minimize or close the window with the buttons in the top right corner of every window. 
+
+[[/images/image-025.png]]
+
+All windows are shown / hidden also with the help of the menu. 
+
+# Main operations and terms
+
+When you are working in the map editor you will often have to fulfill the same operations. 
+
+## Create a new object (file) for a parameter 
+
+[[/images/image-026.png]]
+
+To create a new object (file) for a parameter choose the line with this parameter... 
+
+[[/images/image-027.png]]
+
+... and left-click in the column Value. Two buttons will be displayed – the ellipsis and New. To create a new object / file press the button New. 
+
+[[/images/image-028.png]]
+
+The new window will be displayed, in which you should enter the name of the new object (file name).
+
+[[/images/image-029.png]]
+
+If you press the button Add Type, the type of the object (file) will be added to the name automatically.
+
+[[/images/image-030.png]]
+
+In some cases the third button “Edit” is added. It means that this file can be edited with the internal text or script editor.
+
+##  Select the path to the object (file) for a parameter 
+
+If you do not want to create a new object (file) and just want to choose the object (file), which already exists, choose the line with this parameter and left-click in the column value. Two buttons will be displayed – the ellipsis and New.
+
+[[/images/image-031.png]]
+
+To open the window with the list of the objects (files) of this class available press the ellipsis.
+
+[[/images/image-032.png]]
+
+In the left part there is the tree with the list of the objects (files) of this class. Choose the one you want and press OK.
+
+##  Editing the value of the object (file) parameter 
+
+If you want to change properties of the object (file) for some parameter, it must be opened for editing. The steps are the same as indicating the path to the object (file). (see above) 
+
+[[/images/image-033.png]]
+
+In the window of choosing objects (files) displayed the window of the object (file) properties is on the right. 
+ 
+Sometimes when setting and editing parameters of the object (file) you may need to open the subordinate objects (files) for editing. (For example – see Chapter 6-03 Music)
+
+## Using context menu
+[[/images/image-034.png]]
+
+When working with the map and objects properties you often have to add / delete parameters and objects and also to minimize (Collapse) and maximize (Expand) their lists. Use the context menu to do it. To call up the context menu choose the field with the parameter you need and right-click on it. In the menu displayed choose the operation you need.
