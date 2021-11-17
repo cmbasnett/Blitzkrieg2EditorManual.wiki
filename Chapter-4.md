@@ -61,17 +61,17 @@ For completing the creation of the new map – press **OK**.
 ## Setting the main parameters of the map
 Every map has a number of parameters, set by the map’s properties (besides of doubling the other setting means). In this section the map’s parameters are considered. Setting the player’s parameters is considered in Chapter 00-00 The parameters of the player. 
 
-[[/images/image-045.png]]
+[[/images/image-046.png]]
 
 To switch to the map’s properties choose file `mapinfo.xdb` in the folder with your map’s name in the `MapInfo` table. 
 
-[[/images/image-046.png]]
+[[/images/image-047.png]]
 
 Or use the command Properties in the Object menu and the appropriate toolbar. 
 
 In the Selection Property Window you will see the information on the map’s properties. 
 
-[[/images/image-047.png]]
+[[/images/image-048.png]]
 
 Further some parameters which draw attention when creating a new map will be explained. 
 
@@ -83,7 +83,7 @@ The weather on the map (in particular atmospheric precipitates), besides visual 
 
 All the types of the weather are set in the **Weather** parameters group. 
 
-[[/images/image-048.png]]
+[[/images/image-049.png]]
 
 ## `WindDirection`
 Defines the wind direction in degrees from Y datum line. This parameter influences the behaviour of the trees and the direction the white surfs are coming from on the sea surface (in case there is a coastline on the map).
@@ -170,7 +170,7 @@ Changing the map terrain, patterning textures and designing regions with the giv
 ## Preparing the terrain of the map
 To start working with terrain proceed to the section Terrain in the Tools Window. Choose the tab **Terrain**.
 
-[[/images/image-049.png]]
+[[/images/image-050.png]]
 
 There are the main tools for designing terrain and patterning textures of the surfaces:
 
@@ -220,3 +220,14 @@ Moreover, before starting to create the terrain and to place objects, it is reco
 For patterning textures the tool Fill Terrain and the list of textures available (_Terrain Tile_) are used. Choose the desired texture type, the tool _Fill Terrain_ will be used automatically, and “fill” the spot of the map surface, you want to. 
 
 Use  the texture types according to your goals – for example, to place the region of the future forest – choose the type _Forest_ from the textures list and for the farmer’s field – choose _LightField_.
+
+## Fields
+For automatic creating and filling chosen regions with textures and objects use the tool of creating Fields – the tab Fields in the section Terrain.
+
+The function of this tool is automation of the textures patterning process (patterning tiles on the surface), placing the flora and changing the terrain in the certain region, chosen by the user. 
+
+Also, the user can perform the same actions separately, using the tools of the sections Terrain and Objects, and the tool Fields is used for saving time and designing a great variety owing to random placing the objects and tiles. 
+
+[[/images/image-051.png]]
+
+For working with Fields open the tab in the section Terrain.
