@@ -323,3 +323,84 @@ To run the mission in “Blitzkrieg 2” game created in the map editor before d
 2. In the main menu open the console with the help of the key tilde (<kbd>~</kbd>)
 3. In the console displayed type the command `map` (in lower-case) and the path to your map, beginning with the folder which is the first after the folder `Data`. You will get something like this: `map Custom\Missions\MyTestMap-003\mapinfo.xdb`. The full path to this map will be as follows: `C:\Blitzkrieg 2\data\Custom\Missions\MyTestMap003\mapinfo.xdb`
 4. After pressing the key <kbd>Enter</kbd> the map will be loaded. If you have not done the hyper screenshot for your map yet– the map will be loaded with the standard hyper screenshot.
+
+# Share and transfer custom maps
+If you want to share a map you’ve created with your friends or publish it on an Internet resource, dedicated to Blitzkrieg 2, you must pack the whole folder with your map (or mission) 
+ 
+For example, if you’ve created the map that is located in `C:\Blitzkrieg 2\data\Custom\Missions\MyTestMap-003\` folder, you must pack the whole contents of the folder. Make sure, that no files are missed, especially `mapinfo.xdb`.
+ 
+You can send the archive that you’ve made to your friends or publish it in the Internet.
+
+# Hot Keys
+When working with the map editor some actions are easier to fulfill with the help of hot keys. Here are the keys combinations, which will be useful when creating maps.
+
+Key | Description
+----|------------
+<kbd>Ctrl</kbd>+<kbd>N</kbd> | create a new map 
+<kbd>Ctrl</kbd>+<kbd>O</kbd> | open the map created and indexed before 
+<kbd>Ctrl</kbd>+<kbd>S</kbd> | save all the changes on the map 
+<kbd>Alt</kbd>+<kbd>F4</kbd> | save all the changes on the map and exit the editor 
+<kbd>Insert</kbd> | insert an object, value (file name), control point 
+<kbd>Delete</kbd> | delete an object, value (file name), control point 
+<kbd>Home</kbd> | unlink objects 
+<kbd>Enter</kbd> | open object properties (unit / building etc.) in the Selection Property Window / Complete creating VSO or Field  
+<kbd>Ctrl</kbd>+<kbd>C</kbd> | copy the value (file name) 
+<kbd>Ctrl</kbd>+<kbd>V</kbd> | insert the value (file name) 
+<kbd>Ctrl</kbd>+<kbd>Z</kbd> | undo the last change (only when working with objects and the terrain) 
+<kbd>Ctrl</kbd>+<kbd>Y</kbd> | redo the last change if it has not been cancelled before (only when working with objects and the terrain) 
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> | show / hide Selection Property Window 
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> | show / hide Game Database Window 
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> | show / hide Log Window
+
+When working on the map you can use the left key <kbd>Alt</kbd> and the mouse cursor for rotating the map. 
+ 
+Moving the mouse when pressing RMB you can zoom in and out. 
+ 
+The unit and the object will be linked if you drag the unit on the object (or the vehicle) when pressing the key <kbd>Shift</kbd>. 
+
+# Tables and filters
+The experienced users can use the opportunity to set the filters and additional database tables. 
+
+## Game Database Tables
+**Game Database Tables** – all the game data are sorted out in types. For example, when you are editing the map, you automatically work with the table `MapInfo`. You can work with many other objects and data types of “Blitzkrieg 2” game in the same way.
+
+> Important Note: We recommend only experienced users to work directly with the tables, as in the working process the game data can be changed, what can lead to the incorrect game’s or users map’s functioning
+
+As it is recommended only to the experienced users to work with the data through Game Database Tables, this manual does not contain the descriptions of the tables and data types. You can change them at your own risk. 
+
+[[/images/image-037.jpg]]
+
+To call up the Game Database Tables of Blitzkrieg 2 press the key combination <kbd>Ctrl</kbd>+<kbd>T</kbd>, alternatively, use the command **Select Tables** in the menu **File** or its analogue on the toolbar. 
+
+## Filters
+When creating and editing maps you can use the opportunity to work with objects filters and map’s properties. Also you can turn on and set the Grid according to your needs – when working with the terrain and placing objects on the map. 
+ 
+To call up the window of filters setting choose the line View Filter in the menu tools or use the button on the toolbar.
+
+[[/images/image-038.jpg]]
+
+In the window displayed you can turn on the filters of the objects visible on the map:
+
+Object Type | Description
+------------|------------
+Object |  turn on / off all the simple objects, including Flora. 
+MechUnit | turn on / off all the vehicles
+Building | all the buildings
+Fences | all the fences
+Entrenchments | the entrenchments
+Squad | the personnel
+Bridge | the bridges
+Terra | the spots of the terrain
+Mine | the mines and mine fields
+
+Besides filters, you can turn on or off the Grid for different objects and switch it to on the Tiles menu – **Visual tile** or **AI tile**. It is convenient, for working with the terrain and when placing objects.
+
+# Tips when working with the editor 
+
+* Often save your map. 
+* Check passability on the map. 
+* When placing objects on the map do not forget to optimize your map. For example, you should not cover the map 14 by 14 with a thick layer of grass even it is the jungle. The grass will not be seen under the trees. 
+* A great number of the forces densely deployed on the map will not guarantee that the mission will be interesting, but it will be complicated and slow. 
+* Before placing cliffs it is more reasonable to make a hill first and then to surround it with the cliffs. 
+* If at the start of the mission the air force must be on the map, you can just place aircraft on the map and set start command for them. For example, it is suitable for placing the recon aircraft. 
+* If the game hangs right after the loading the mission, the most probably it is because of the script. Unfortunately, despite the syntax check, the editor cannot reveal errors. 
