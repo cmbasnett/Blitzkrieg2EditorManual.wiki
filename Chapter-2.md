@@ -269,3 +269,57 @@ Choose the parameter you need and left-click in the column Value of the correspo
 For creating a new map choose the item **New** in the File menu or press the keys <kbd>Ctrl</kbd>+<kbd>N</kbd>. 
  
 To save the current map and all changes that have been done choose the item **Save all** in the File menu or press the keys <kbd>Ctrl</kbd>+<kbd>S</kbd>.
+
+# Opening the map for editing
+To open the map already created for editing – it must be in the maps and missions list (Game Database Window). 
+ 
+If the map you need is in the list – just double left-click on it. Also, you can open the map through the item **Open** in the menu File or with the keys combination <kbd>Ctrl</kbd>+<kbd>O</kbd>.  When opening the map with the help of the menu or keys combination – the window with the list of all maps known to the editor will open.
+ 
+If in the maps list, known to the editor there is no map you need, it means that it has not been indexed and put in the files list, used by the editor. How to index the map, see the next chapter – Indexing maps.
+ 
+If at the moment you are opening the map you have already the other map opened – you will be offered to save all the changes made on the current map.
+
+# Indexing Maps
+You can index the map in two different ways.
+
+## Variant 1
+Put the map folder into the `Data` folder of Blitzkrieg 2 game so that the path looks as follows: `<Blitzkrieg 2_Game>\Data\<Your_Map_folder>`.
+
+Make sure the map folder contains the file `mapinfo.xdb`. 
+ 
+Open the map editor and Windows Explorer.
+ 
+Drag the file `mapinfo.xdb` from Windows Explorer to the map editor workspace. Save the map. After that the new map will be automatically indexed and afterwards it will be available in the list of the maps indexed.
+
+## Variant 2
+Put the map folder into the Data folder of Blitzkrieg 2 game so that the path looks as follows: `<Blitzkrieg 2_Game>\Data\<Your_Map_folder>`. 
+ 
+Make sure the map folder contains the file `mapinfo.xdb`. 
+ 
+Find the file `dbindex.bat` in the folder `<Blitzkrieg 2_Game>\Data\` and run it. After that all files in the folder `<Blitzkrieg 2_Game>\Data\` will be indexed again and all new maps will be available in the map editor for editing. 
+
+# Exiting the editor
+To exit the editor – choose the item **Exit** in the menu File or use the keys combination <kbd>Alt</kbd>+<kbd>F4</kbd>. 
+ 
+When exiting the editor you will be offered to save all the changes made on the current map. 
+
+# Links history
+When working with files the map editor saves all links history of the maps opened before. You can load any of the maps opened earlier, choosing them from the list (the item **Recent Maps**) in the menu **File **on the condition that the map opened was not renamed or removed. 
+
+# Running the new map in the game
+To run the map created before is possible in two different ways: 
+
+## Variant 1
+If the map created in the editor or the map folder are in `<Blitzkrieg 2_Game>\Data\Custom\Missions\<Path_to_Your_Map_folder>`, it can be run with the help of the menu item **Custom Missions**, available from the main game menu. 
+
+[[/images/image-036.jpg]]
+
+When choosing the item **Custom Missions** in the main game menu the window of choosing users maps is opened. Choose the map and run it, pressing **OK**.
+
+## Variant 2
+To run the mission in “Blitzkrieg 2” game created in the map editor before do the following (the map folder must be in the folder `<Blitzkrieg 2_Game>\Data\Custom\Missions\<Path_to_Your_Map_folder>`): 
+
+1. Run “Blitzkrieg 2” game 
+2. In the main menu open the console with the help of the key tilde (<kbd>~</kbd>)
+3. In the console displayed type the command `map` (in lower-case) and the path to your map, beginning with the folder which is the first after the folder `Data`. You will get something like this: `map Custom\Missions\MyTestMap-003\mapinfo.xdb`. The full path to this map will be as follows: `C:\Blitzkrieg 2\data\Custom\Missions\MyTestMap003\mapinfo.xdb`
+4. After pressing the key <kbd>Enter</kbd> the map will be loaded. If you have not done the hyper screenshot for your map yet– the map will be loaded with the standard hyper screenshot.
