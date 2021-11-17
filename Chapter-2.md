@@ -28,19 +28,14 @@ Besides, there are some info windows and Tools Window, including the main tools 
 The map editor interface for the game “Blitzkrieg 2” consists of:
 
 [[/images/image-004.png]]
-## 1. Different Menus
-Several menus contain all the necessary commands for working with the map editor. 
-## 2. Toolbars
-Toolbars display icons of the commands, duplicating commands in different menus. You can hide or show toolbars choosing the options in the menu View. 
-## 3. Selection Property Window
-This window displays properties of the selected or chosen object. As a rule, these are properties of the map and units / buildings. You can hide or show windows choosing the options in the menu View.
-## 4. Game Database Window
-This window displays the list of the objects in the current game’s data table. As for the map editor – it displays the list of maps, indexed by the editor.
-## 5. Minimap Window
-The window with the minimap. It displays the sketchy view of the terrain’s peculiarities in the current map.
-## 6. Tools Window
-The window with the main tools, used when creating and setting the map. It contains tools Terrain, Objects, Gameplay and Script (for details see Chapter 2-05 “Tools”).
-## 7. Log Window
-The window with the editor’s work log. It records the operations, such as opening and saving a map, creating a minimap and a hyper screenshot, and also about all the errors occurred in the editor’s work.
-## 8. Coordinates
-The current cursor coordinates are displayed here (both in pixels and tiles).
+
+No. | Name | Description
+---|---|---
+1 | Different Menus | Several menus contain all the necessary commands for working with the map editor. 
+2 | Toolbars | Toolbars display icons of the commands, duplicating commands in different menus. You can hide or show toolbars choosing the options in the menu View. 
+3 | Selection Property Window | This window displays properties of the selected or chosen object. As a rule, these are properties of the map and units / buildings. You can hide or show windows choosing the options in the menu View.
+4 | Game Database Window | This window displays the list of the objects in the current game’s data table. As for the map editor – it displays the list of maps, indexed by the editor.
+5 | Minimap Window | The window with the minimap. It displays the sketchy view of the terrain’s peculiarities in the current map.
+6 | Tools Window | The window with the main tools, used when creating and setting the map. It contains tools Terrain, Objects, Gameplay and Script (for details see Chapter 2-05 “Tools”).
+7 | Log Window | The window with the editor’s work log. It records the operations, such as opening and saving a map, creating a minimap and a hyper screenshot, and also about all the errors occurred in the editor’s work.
+8 | Coordinates | The current cursor coordinates are displayed here (both in pixels and tiles).
