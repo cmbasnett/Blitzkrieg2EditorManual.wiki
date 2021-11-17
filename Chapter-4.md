@@ -142,3 +142,81 @@ specifies playlists for performing during the mission. (for details see Chapter 
 
 ## `ScriptEffects`
 is not used
+
+# The terrain on the map
+
+Designing the terrain on the map consists of cyclic changing of heights on the map, patterning textures, placing VSO and map objects etc. 
+
+This process is recommended to be divided into several stages, which allow to estimate the scale of the changes made and their mutual correspondence. For example:  
+
+First, you should start with **Marking the map**, using the patterning textures tool and mark the places where the future main peculiarities of terrain will be located – heights, roads, rivers, settlements and flora. 
+
+After that you can proceed to **Working out in details** on the map.
+
+## Landscape of the Map
+When creating any kind of a map, the most important indicator of its excitement and equilibrium is the well prepared landscape.
+
+> Landscape is the integration of nature elements, such as terrain, fields, forests and lakes and man-made objects (roads, buildings, bridges, fortifications, etc.)
+
+The landscape of the map in “Blitzkrieg 2” can be divided into several parts:
+
+* Terrain (height differences and cliffs)
+* Lakes
+* Forests and flora
+* Man-made objects (roads, buildings and settlements, fortifications, units placed on the map, etc.)
+
+Changing the map terrain, patterning textures and designing regions with the given type of flora (rapid designing forests and fields) are described further.
+
+## Preparing the terrain of the map
+To start working with terrain proceed to the section Terrain in the Tools Window. Choose the tab **Terrain**.
+
+[[/images/image-049.png]]
+
+There are the main tools for designing terrain and patterning textures of the surfaces:
+
+1. Choosing the brush type: Patterning textures (Fill Terrain); Raising heights (Up Terrain Height); Lowing heights (Low Terrain Height); Smoothing terrain (Low Terrain Height); Aligning terrain (Make Plato).
+2. Choosing the size of the effect area: Very small (Very Small Brush); Small (Small Brush); Medium (Medium Brush); Large (Large Brush) and Very Large (Very Large Brush). 
+3. Choosing the shape of the effect area: Circle (Circle Brush) or Square (Square Brush)
+4. Switched off parameter: Refresh terrain (Fix Cliffs) 
+5. Choosing the type of texture for patterning on the surface from the list Terrain Tile (for the tool Fill Terrain only)
+
+The process of designing terrain is iterative, i.e. divided into repeating cycles. First, rough patterning with the textures is recommended for scheme marking the future map, then – designing the terrain, after that – basic patterning the terrain and in the end – completing patterning the terrain.
+
+## Designing the Terrain
+For designing the terrain choose brush, the size and the shape of the effect area, according to your goals.
+
+### Heights
+For changing heights choose the brush type Raising heights (_Up Terrain Height_) or Lowing heights (_Low Terrain Height_). These two tools work similarly. The only difference between them – assigning the mouse buttons. 
+
+When using the tool Raising heights (_Up Terrain Height_) and pressing the left mouse button, the processed spot of the map rises up, when pressing the right mouse button – the spot of the map goes down. 
+
+When using the tool Lowing heights (_Low Terrain Height_) the functions of the mouse button switch - when pressing the left mouse button, the processed spot of the map goes down, when pressing the right mouse button – the spot of the map rises up.
+
+### Smoothing the terrain
+Smoothing the terrain 
+When using tools for changing heights it is difficult to achieve the smooth terrain when it is necessary for some purposes. 
+
+If you use the tool _Smoothing terrain_, the desired result can be achieved. 
+
+This tool functions as follows: the average height of the processed area is calculated, and all the heights in the processed borders are gradually (according to the number of uses) aligned up to this parameter.
+
+### Aligning the Terrain
+This tool appears to be convenient when you have to design a flat ground on the certain height for a building, settlement, etc. 
+ 
+When using this tool, a flat ground is created according to the parameters of the point chosen as a standard. On this processed surface all points, regardless of their own height are aligned up to the height required. 
+
+To create a flat ground on the height given, first, you should choose the point, whose parameters will be used afterwards for aligning the terrain. To do it, right-click on the point desired. The height of this point will be used for aligning the terrain. 
+
+For aligning the terrain left-click on the point desired (under the condition that the parameters of the standard point, which will be used for aligning the terrain, have been saved). 
+
+## Patterning textures
+
+Any terrain ought to be filled with special textures, which represent hills, mountains, forests, settlements, etc.
+
+The process of patterning textures often take turns with changing the terrain. 
+
+Moreover, before starting to create the terrain and to place objects, it is recommended to mark the map with the texture tools. It simplifies the further work on the map. 
+
+For patterning textures the tool Fill Terrain and the list of textures available (_Terrain Tile_) are used. Choose the desired texture type, the tool _Fill Terrain_ will be used automatically, and “fill” the spot of the map surface, you want to. 
+
+Use  the texture types according to your goals – for example, to place the region of the future forest – choose the type _Forest_ from the textures list and for the farmer’s field – choose _LightField_.
