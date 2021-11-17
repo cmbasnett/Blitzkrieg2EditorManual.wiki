@@ -1,4 +1,3 @@
-# Chapter 1
 [[/images/image-001.jpg]]
 
 
