@@ -39,3 +39,20 @@ No. | Name | Description
 6 | Tools Window | The window with the main tools, used when creating and setting the map. It contains tools Terrain, Objects, Gameplay and Script (for details see Chapter 2-05 “Tools”).
 7 | Log Window | The window with the editor’s work log. It records the operations, such as opening and saving a map, creating a minimap and a hyper screenshot, and also about all the errors occurred in the editor’s work.
 8 | Coordinates | The current cursor coordinates are displayed here (both in pixels and tiles).
+
+#  Map editor’s commands
+Before you start working with the Blitzkrieg 2 map editor, you should get to know the structure and functions of the Blitzkrieg 2’s main commands and tools.
+
+> Important Note: This manual describes only the commands used for creating maps and missions.
+
+## Menu File Commands
+[[/images/image-005.jpg]]
+Name | Description
+---|---
+New | create a new Blitzkrieg 2 map
+Open | open a Blitzkrieg 2 map 
+Close | close a current map (if the map has changes, which were not saved, the dialogue window will appear suggesting that you should save the changes) 
+Save All | Save all the data (a map, object’s properties etc.)
+Recent Maps | the list of the links to the maps created/edited earlier 
+Recent Resources | the list of the links to the resources created/edited earlier  (set for MOD’s creators) 
+Exit | exit the editor (if the map has changes, which were not saved, the dialogue window will appear suggesting that you should save the changes) 
