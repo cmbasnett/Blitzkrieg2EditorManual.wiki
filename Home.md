@@ -7,7 +7,7 @@
 2. Warning
 3. Copyrights and info
 
-# Chapter 2 
+## Chapter 2 
 1. General information
 2. Working with the map editor
 3. Interface
