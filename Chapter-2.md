@@ -255,3 +255,17 @@ Sometimes when setting and editing parameters of the object (file) you may need 
 [[/images/image-034.png]]
 
 When working with the map and objects properties you often have to add / delete parameters and objects and also to minimize (Collapse) and maximize (Expand) their lists. Use the context menu to do it. To call up the context menu choose the field with the parameter you need and right-click on it. In the menu displayed choose the operation you need.
+
+## Choosing or entering the parameter
+Also, when working with different properties and parameters of the map or objects you often need to enter or choose the value of these parameters in letters / numbers. 
+
+[[/images/image-035.png]]
+
+You can do it with the jump-menu, type the value or choose it with a slider. 
+ 
+Choose the parameter you need and left-click in the column Value of the corresponding line. After that choose the value in the jump-menu or with the slider. Or just type it.
+
+# Creating and saving a map
+For creating a new map choose the item **New** in the File menu or press the keys <kbd>Ctrl</kbd>+<kbd>N</kbd>. 
+ 
+To save the current map and all changes that have been done choose the item **Save all** in the File menu or press the keys <kbd>Ctrl</kbd>+<kbd>S</kbd>.
