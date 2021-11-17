@@ -66,6 +66,8 @@ In the multiplayer maps properties you should specify the coordinates of the fla
  
 You can do it varying the value of `MPStartPos` parameter in the parameters group of the player present on the map.
 
+[[/images/image-105.png]]
+
 The parameter MPStartPos has only two values – coordinates x and y – it is enough for displaying the flag on the minimap. 
 
 Enter the values of the coordinates of the main (start) reinforcements points or key buildings, belonging to the player, in round figures.
@@ -74,7 +76,7 @@ Enter the values of the coordinates of the main (start) reinforcements points or
 
 When creating singleplayer missions it is recommended to show the player, what was the reason for the victory or defeat. I.e. to show the spot on the map or the object, which the player captured / destroyed or, on the contrary, did not defend. Otherwise, after completing the missions the automatic camera shows the spot of the map, which the player saw, when he was completing the mission.
 
-[[/images/image-105.png]]
+[[/images/image-106.png]]
 
 To do it use the special parameter `Final Positions` in map properties.
 
@@ -90,7 +92,7 @@ Further we will name the units, called by the player from the reinforcements poo
 
 The number of the calls and reinforcements types available for every mission cannot be changed during the mission.
 
-[[/images/image-106.png]]
+[[/images/image-107.png]]
 
 To allow the player to call reinforcements in the game – for every map (mission) reinforcements types and staff, available in this mission, their number and reinforcements respawn points must be indicated.
 
@@ -98,17 +100,17 @@ Also the recycle time coefficient for reinforcements can be given.
 
 Choosing reinforcements types from those available
 
-[[/images/image-107.jpg]]
+[[/images/image-108.jpg]]
 
 To choose the reinforcement’s type and staff switch to map properties and find the players’ (sides’) settings present on the map.
 
 Choose the player, whose list of available reinforcements will be edited.
 
-[[/images/image-108.png]]
+[[/images/image-109.png]]
 
 Choose the line `ReinforcementsTypes`
 
-[[/images/image-109.png]]
+[[/images/image-110.png]]
 
 Add as many reinforcements as needed – every reinforcement added specifies the type and the staff of the reinforcements group, which can be called. 
  
@@ -118,7 +120,7 @@ Press the button with the ellipsis to choose the type of reinforcements from tho
  
 In case the new type of reinforcements is being created you need to enter its name. For the further setting the reinforcements of this type it is necessary to press the button with the ellipsis (For details of creating the new type of reinforcements see below).
 
-[[/images/image-110.png]]
+[[/images/image-111.png]]
 
 In the window opened the list of all reinforcements as the tree is displayed. 
  
@@ -131,7 +133,7 @@ corresponding historic periods.
 ## Creating your own reinforcements type
 Besides reinforcements, created by B2 designers, you can create you own reinforcements types.
 
-[[/images/image-111.png]]
+[[/images/image-112.png]]
 
 Information on reinforcements and their parameters to be set consist of the following (the 
 information given further concerns only the parameters, changing and setting which is 
@@ -144,7 +146,7 @@ For example, if you create a reinforcement and specified its type as LIGHT TANKS
 
 > If the unit is on the map initially, the experience saved will also be given to the corresponding reinforcements type. The correspondence table is available in `AIGameConsts`.
 
-[[/images/image-112.png]]
+[[/images/image-113.png]]
 
 To choose the reinforcements type – left-click in the column value for the `Type` parameter and choose the type needed in the list-box.
 
@@ -152,13 +154,13 @@ To choose the reinforcements type – left-click in the column value for the `Ty
 
 >Important Note: Changing the following parameters is recommended only for creating MODs (**IconTexture, LocalizedNameFileRef, TooltipFileRef, LocalizedDescFileRef**)
 
-[[/images/image-113.png]]
+[[/images/image-114.png]]
 
 If you are working with the reinforcement just created, it is necessary to add as many entries in this field, as many units you are planning to include in this reinforcement
 
 ## Setting reinforcement units parameters (in the field Entries)
 
-[[/images/image-114.png]]
+[[/images/image-115.png]]
 
 ### `MechUnit`
 This field is used for the mechunits – armored units, artillery, air forces etc. – you should identify the unit in the line.
@@ -170,13 +172,13 @@ In the case, when the units staff includes units, acting together or depending o
 ### `LinkWith`
 You should enter the value of the parameter `LinkIndex` of the unit, to which you want to link the current unit. If the value in this field is `-1`, linking is not possible.
 
-[[/images/image-114.png]]
+[[/images/image-116.png]]
 
 In the picture you can see two units, one is linked to the other (the value of the field `LinkWith` of one unit is equal to the value in the field `LinkIndex` of the second one). 
 
 ## Defining the number of reinforcements calls
 
-[[/images/image-115.png]]
+[[/images/image-117.png]]
 
 To appoint the number of available reinforcements calls, find the line `ReinforcementsCalls` in the map properties and set the value you want.
 
@@ -202,15 +204,15 @@ For placing reinforcement points on the map switch to the section Gameplay in th
 
 Reinforcement Points are unique for every player (side), so make sure, that you have chosen the desired side when placing reinforcement points.
 
-[[/images/image-116.png]]
+[[/images/image-118.png]]
 
 To add a reinforcement point on the map, press the button Add to the left of the player’s options field.
 
-[[/images/image-117.png]]
+[[/images/image-119.png]]
 
 The reinforcement point will be displayed on the map automatically. The picture shows that the new reinforcement point was added to the list (point 2), at that in the field Deploy template there is no appointed template of reinforcement call in this point.
 
-[[/images/image-118.png]]
+[[/images/image-120.png]]
 
 The reinforcement point is the circle of a small diameter with one control point (point 1 in the center), which defines the reinforcement point coordinates, a vector of orienting datum line y of the deployment template (point 2)  and a special airforces respawn point (point 3), which is connected with this reinforcement point, but can be placed at any distance from it.
 
@@ -230,14 +232,19 @@ Using deployment template you can set any units formation in the reinforcement c
 
 For example, when the reinforcement called appears on the road, and it is needed that the units form a column to be adequate for moving along this road. The opposite example, when the reinforcement called must march in deployed formation on the open area.
 
-[[/images/image-119.png]]
+[[/images/image-121.png]]
 
 To set the deployment template for the reinforcement point choose the point in the list of the points already deployed on the map and press the button Deploy Template.
 
-[[/images/image-120.png]]
+[[/images/image-122.jpg]]
 
-In the list displayed choose Common DeployTemplate and press OK. In most cases assigning the other or additional Deploy Templates are not required.
+In the list displayed choose Common DeployTemplate and press **OK**. In most cases assigning the other or additional Deploy Templates are not required.
 
 However, if you want to appoint the deploy template separately, use the function Typed Template (see below).
 
-[[/images/image-119.png]]
+[[/images/image-123.png]]
+
+### The attribute to the player (The parameter is default)
+
+[[/images/image-124.png]]
+
