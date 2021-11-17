@@ -231,3 +231,293 @@ Also, the user can perform the same actions separately, using the tools of the s
 [[/images/image-051.png]]
 
 For working with Fields open the tab in the section Terrain.
+
+### 1. Choosing the template for creating a field.
+To start work on creating a field you should choose the pattern first. For that find the field **Available Fields**, in which the current path to the pattern of the field, being generated, is indicated. This path is as follows: `Other\Fields\All\Spring\FirPineForest\Field`.
+
+[[/images/image-052.png]]
+
+Choose one of the available patterns in the list-box.
+
+Note the fact that every pattern contains information on the season (setting), for which it is assigned (`Other\Fields\All\Spring\FirPineForest\Field`), and, accordingly, the name of the pattern (`Other\Fields\All\Spring\FirPineForest\Field`).
+
+The parts `Other\Fields\All` and `Field` (`Other\Fields\All\Spring\FirPineForest\Field`) are standard and do not change.
+
+All the patterns available for our map depend on the season (setting), which were chosen when creating a map. I.e. – if when creating a map you chose the season Spring, only the patterns of the fields, created for this season, will be available for you. It is connected with the fact that every season needs its tiles, the state of the leaves and other flora.
+
+There are some universal patterns foe creating mine fields, which can be used regardless of the season and setting on the map.
+
+In the present editor version the patterns for the fields Africa and Autumn are not provided.
+
+Therefore, if the field of choosing the pattern (Available Fields) is empty, it means that for the season and current set of your map no patterns are provided. Try to change the season or current set or visit our official site Blitzkrieg 2 for searching the updates and additional information.
+
+### 2. The function Randomize Polygon
+After choosing the pattern for the field you can use the function of random generating of the field borders – in this case the marked borders of the field will be randomly provided with the additional guiding points and slightly distorted.
+
+### 3. Parameters of filling the planned field
+When creating a field you can choose the parameters of filling this field: 
+ 
+Parameter | Description
+----------|------------
+Fill Terrain | defines, if the surface of the field is filled with tiles (i.e. if the surface textures are changed according to the pattern). 
+Place objects | defines if the different objects, such as trees, bushes and other flora and environment objects are placed automatically.
+Modify Terrain Heights | defines, if the terrain is modified within the field.
+Fill Terrain | defines, if the surface of the field is filled with tiles (i.e. if the surface textures are changed according to the pattern). 
+Place objects | defines if the different objects, such as trees, bushes and other flora and environment objects are placed automatically. 
+Modify Terrain Heights | defines, if the terrain is modified within the field.
+
+### 4. The field borders
+After choosing the pattern and all the necessary parameters are defined, it needs to place the borders of the field. Left-click on any point on the map, and a red circle appears with the cursor. 
+
+To start marking the field on the map – click on the first (start) point, then add the required number of the guiding points to the contour, with the help of which, afterwards, it will be possible to change the borders of the field created. 
+
+For completing defining the field borders – press <kbd>Enter</kbd>.
+
+[[/images/image-053.jpg]]
+
+If you have not activated the function Randomize Polygon, you will get the field...
+
+[[/images/image-054.jpg]]
+
+...exactly corresponding to the control points specified. 
+
+After the field borders are defined – you can change them or move the whole field, using the control points on the field borders. 
+
+When choosing the field borders on one point your actions influence only this point and borders, which connect this point with the next points. 
+
+When choosing the field borders on several points, your actions influence several points at once. 
+
+When working with the field borders on all points, you move the whole object at once. 
+
+### 5. Filling the field
+After the field borders are placed and have the appropriate shape – fill the field with the pattern chosen, pressing <kbd>Enter</kbd>.
+
+[[/images/image-055.jpg]]
+
+The picture shows that the borders marked before are filled with the objects and textures according to the pattern chosen. 
+
+After the field has been filled – you cannot change or move it.
+
+# Terrain objects
+Terrain objects are the main terrain modifiers in Blitzkrieg 2. Terrain objects are also called Vector Stripe Objects or VSO – i.e. the objects whose shapes, sizes and height is set and defined with the vectors and guiding points on them. In this manual we will use the VSO acronym to denote any terrain objects. 
+
+VSO are terrain defining elements of any map. In the other words – location of rivers, lakes, roads etc. define the structure of the map in many respects. 
+
+That is the reason why it is recommended to place VSO at the very beginning of creation of the map.
+
+## 1. The difference between VSO and other objects
+
+The difference between VSO and common map objects is in the fact that VSO are placed on the map as contour, which can be easily modify and set, and then are integrated as terrain modifier.  
+
+VSO contours, as common objects, can be easily moved on the map. At that the vector objects have no damage extent and some parameters – unlike common map objects VSO have no object properties which can be modified and whose settings influence something.
+
+## 2. VSO guiding points and their distinction from the control points of the other objects.
+
+Every vector object has several types of points, at that their functions differ from control points of the common objects. 
+
+They are red points, defining the contour of the object and its curvature; red points, defining the width of the whole object or, “shores” (rising/falling adjacent spot); blue points, defining the height of the object (for the cliffs only).
+
+## 3. VSO objects are divided into several categories:
+
+### Roads
+Roads are used for marking the main transport communications, connecting settlements and military bases and are the main way for the rapid transportation of the troops and military equipment. Roads are the most possible ways for placing traps, mine fields and artificial obstacles. 
+
+Roads differ from the rest of the scenery by constant passability and the units speed.
+
+### Rivers
+River is the main water obstacle on the scenery. The rivers are one of the main factors taken into consideration when strategic planning. Forcing the rivers, searching and controlling the places, suitable for crossing, and also repair and destroying the bridges are the most important stages of any military action.
+ 
+In the game Blitzkrieg 2 you cannot build bridges during the mission.
+
+### Lakes (swamps)
+Lakes are one of the water obstacles, which can be used by the above-water equipment for operations. 
+
+Swamps in Blitzkrieg 2 differ from the lakes by textures, though are the objects with the same functions. 
+
+### Cliffs
+Modifiers of the scenery which are insurmountable obstacles.
+
+### Coastline
+The coastline allows to create the region of the map, covered with the water with waves and surf, which is used for depicting seas or big lakes. 
+
+The coastline is on the map also if it is necessary to realize the troops landing or the above-water ships battle. The coast differs from the lakes and swamps by the waves, indicating that it is a big pond.
+
+----
+
+All these objects differ from each other by the principle of placing them on the map. 
+ 
+Every category of VSO is divided into several types, divided into geographic and seasonal, which in their turn consist of several object types. Choose the type of the object, which is suitable for the scene of your script and season. 
+
+For example, the VSO category **Crags** is divided into several types: Africa, Asia, Autumn, Spring, Summer, Winter (at that seasons relate to the objects typical for Europe). The type chosen define the appearance of the objects. Every type contain several types of objects, decorated according to the type they belong to. As a result, you can choose European summer stone cliff (`Crags` >> `Summer` >> `Rock Crag`) 
+
+# Placing terrain objects (VSO)
+Before placing VSO on the map you should decide on the general topology of the map. Decide, where you will have height differences. It is connected with the fact that placing rivers and other obstacles on the heights has its peculiarities, which will be described below.
+
+[[/images/image-056.png]]
+
+For placing VSO on the new map or on the map, created before, it is necessary to use VSO working mode. Choose the tab **VSO** in the section **Objects** in **Tools Window**. The editor will get to the VSO working mode.
+
+[[/images/image-057.png]]
+
+This tab contains the drop down category and VSO type filter and also additional settings parameters. Before placing any vector object on the map you can change the values of the two parameters – Width and Opacity. However, we recommend to change the parameters of the objects, already placed on the map.
+
+Choosing the vector objects for placing is identical to choosing Map objects.
+
+Placing all vector objects on the map consists of choosing the start and intermediate points, defining the object’s contour.
+
+To place a VSO object on the map – choose the required type from the list.
+
+> Important Note: when choosing vector objects the cursor on the map does not change its shape and is not connected with the shape of the object, as in the case of placing equipment, forces, etc.
+
+## Placing Roads
+The roads are divided into the following types:
+
+Type | Description
+----------|------------
+Path | A path
+RailroadEmbankment | A railroad with an embankment
+RaidroadGravel | A railroad with gravel
+RailroadTown | A railroad in town (recommended to be placed in towns)
+RoadGround | A two-sided ground road
+RoadPaved | A two-sided road, paved with stone (recommended to be placed in towns)
+TownAsphalt | A two-sided road, paved with asphalt (recommended to be placed in towns)
+Track | A track (recommended to be placed in the country)
+UsedAsphalt | A two-sided old broken asphalt road (recommended to be placed in the settlements, where there are actions or have been actions)
+
+Having chosen the type of the road left-click on the point, where the road starts.
+
+[[/images/image-058.jpg]]
+
+As a rule, the road starts from under the edge of the map, at that the start point must be beyond the border of the map. 
+
+[[/images/image-059.jpg]]
+
+After that build the road in the places where you want, putting intermediate points. These points define the main contour and curve of your road. To complete building the road press <kbd>Enter</kbd>.
+
+[[/images/image-060.jpg]]
+
+After that the marked road will be created on the map, at that all control points will still show the contour of the map. With their help you can change the way, the road was built, its width and opacity. 
+
+One characteristic trait of placing roads is automatic connection to the terrain heights. In the other words, the road will always be located on the map surface, entirely following all height differences. Therefore, if you are building the road in the hill or mountain region, you should choose the places without steep height differences, or smooth the terrain under the road deliberately before or after building it. 
+
+When placing roads on the map we especially recommend not to change parameter Width neither before, nor after building the road. The standard width of all roads is already set according to the equipment parameters in the game. Change this parameter only if you really want it. 
+
+> For details of modifying parameters and also about working with guiding point of the vector objects already placed see in the section "Setting the placed VSO".
+
+### Roads passability (the transportation speed on the roads)
+Unlike B1, when every type of the road had its own passability coefficient for different units types, in B2 every type of the road has the same passability coefficient for all types of ground units.
+
+> You can change the width, opacity and the way, the road is laid on.
+
+## Placing the rivers
+
+Rivers are divided into two main types – a **usual river** and a **quay river**.
+
+A usual river has a broken riverside and grass along the edge (as the riverside usually looks like), a quay river a riverside is smooth and has no grass (for example, as the riverside or embankment in settlements looks like). 
+
+[[/images/image-061.jpg]] |
+---|
+before (left) and after (right) raising heights
+
+It is also worth mentioning that if you raise the spot of the terrain in the river region, the river bank will get steep. 
+
+In practice, placing rivers on the map does not differ from building roads
+
+[[/images/image-062.jpg]]
+
+There is only one distinguishing feature – rivers are placed not on the terrain surface, but on the level of start point and below. I.e. the river will always begin approximately on the level of the start point.
+
+[[/images/image-063.jpg]]
+
+At the next stage you can see that the river lowers itself to the start point level despite the fact that the model was laid above the hill. 
+
+Choose the type of the river. Left-click the start point, where your river begins. Define intermediate points.  
+
+Press <kbd>Enter</kbd> to create a river. 
+
+Now you can modify the width and the channel of the river. Unlike roads, whose width correlates with the mobile units parameters, you can modify the width of the river, at that you should pay attention to the changes of the river’s bottom textures.
+
+For details on changing parameters and also about working with control points of the vector objects already placed see the section “Setting the placed VSO”.
+
+> You can change the width, opacity and the channel, the river flows in.
+
+## Placing cliffs
+The cliffs differ in the form of "the shear".
+
+Type | Description
+-----|------------
+Crag | usual
+Excavation | unpaved
+Ground | ground
+GroundGrass | grass-grown
+Quay | a smooth rock (is right for designing embankments in the settlements)
+Rock | rocky
+Sand | sand
+
+Cliffs can be used in several cases – steeps, rocks, cliffs and canyons.
+
+[[/images/image-064.jpg]]
+
+Unlike the other VSO cliffs has an additional setting parameter – height (using blue control points). This parameter cannot be negative.
+
+[[/images/image-065.jpg]]
+
+Having chosen the type of the cliff, Left-click on the start point, where your cliff will begin. After that create as many intermediate points as you need for the further setting heights and curves of the cliff. Press <kbd>Enter</kbd>.
+
+[[/images/image-066.jpg]]
+
+After marking the contour of the future cliff you should set its height. Choose the blue point and pull it up. As it has already been mentioned, the height of the cliff cannot be negative.
+
+[[/images/image-067.jpg]]
+
+Then you should set the width and the contour of the slightly sloping side. Find green points on the cliffs model and pull the ones you need. The green contour defines the width of the sloping side.
+
+[[/images/image-068.jpg]]
+
+Press <kbd>Enter</kbd>, when the contours and heights are set, to create this cliff on the map
+
+> Important Note: when placing cliffs do not forget that they are impassible landscape modifiers.
+
+### Creating canyons
+To create a canyon in the mountains you should first raise a big terrain spot, and then create lowland on this spot (which will be the canyon) and only after that surround it from inside with the cliffs. As a result, you will get the canyon in the mountains. 
+
+### Creating mountains and passes with the cliffs
+Creating beautiful mountains and passes with the cliffs is one of the moist laborious processes, which require attentiveness. Before you start bulking rocks, you should understand  what you want to get as a result: just a picturesque view or an artificial obstacle for units movement; a rocky coastline along the river or a forbidding mountain pass. Mind the fact that rocky mountains are the most problem part for units pathfinding. For example, you should not count on exciting battles in the narrow mountain serpentine or send a big script group through such place. 
+
+After you have put the cliff to the slope, try to get right angles along the cliff’s sides. You can align terrain on the cliff’s edge with a small brush.
+
+Generally, before you create rocky mountains on your dream map, you would better train on the test map.
+
+> Information: You can change the width, the contour of the steep and slightly sloping sides, and also the height of the steep side.
+
+## Placing lakes and swamps
+Lakes can be of the two types – lakes and swamps. Swamps differ by the texture.
+
+[[/images/image-069.jpg]]
+
+To place a lake on the map choose the start point and put the required number of the control points. To create a natural-looking lake you will need to put at least three points clockwise (the coastline inside and marked with a green contour). The lake will take the smooth shape without angles.
+
+[[/images/image-070.jpg]]
+
+Press <kbd>Enter</kbd> to create lake.
+
+[[/images/image-071.jpg]]
+
+Placing the model of a lake counter-clockwise is incorrect. The coastline is oriented outside, which is impossible in case it is a lake. 
+
+> If you create a lake putting control points counter-clockwise, the lake will be created incorrectly.
+
+[[/images/image-072.jpg]] |
+---|
+(the lake created incorrectly) |
+
+It is connected with the position of the coastline (marked with the green contour) and marking the depths of the lake. So, it is not recommended to create a lake putting control points counter-clockwise. 
+
+Having put the required number of the control points, you can change its contours and the width of the coastline. You should take into consideration that a coastline, which is too wide, is not good – to create a natural-looking lake you need a certain minimum of space.
+
+> Unlike rivers, which, partly, can be placed on the hills, when the start point is high enough, lakes are always created on the so called zero level. Therefore, you will not succeed in creating a fascinating mountain lake.
+
+### Islands
+The third type of the lakes objects are islands.
+
+[[/images/image-073.jpg]]
