@@ -56,3 +56,43 @@ Save All | Save all the data (a map, object’s properties etc.)
 Recent Maps | the list of the links to the maps created/edited earlier 
 Recent Resources | the list of the links to the resources created/edited earlier  (set for MOD’s creators) 
 Exit | exit the editor (if the map has changes, which were not saved, the dialogue window will appear suggesting that you should save the changes) 
+
+## Menu Edit Commands
+[[/images/image-006.png]]
+Name | Description
+---|---
+Undo | Undo the last action. This command works only with the objects and when changing the terrain
+Redo |  Repeat the last action (works in the same cases as Undo)
+Cut | Cut (copy and delete) the resource / object / value
+Copy | Copy the resource / object / value
+Paste | Paste the copied resource / object / value
+Delete |  Delete the resource / object / value
+Rename |  Rename the resource / object / value 
+
+## Menu Object Commands
+[[/images/image-007.png]]
+Name | Description
+---|---
+Edit Selection |  Open for editing (edit) the object / resource 
+New Folder | Create a new folder
+New Object |  Create a new object / resource 
+Export | Export the texture into the data file (used when creating the screenshot) 
+Properties | Open the properties of the current map (in Selection Property Window)
+
+## Menu View Commands
+[[/images/image-008.png]]
+Name | Description
+---|---
+Main Toolbar | Show / hide the main toolbar
+Undo / Redo Toolbar | Show / hide the Undo / Redo toolbar
+Edit Toolbar | Show / hide the Edit toolbar
+Object Toolbar | Show / hide the Object Toolbar
+Property Control Toolbar | Show / hide the Property Control Toolbar View
+Toolbar | Show / hide the View Toolbar
+Game Database | Open / close Game Database Window
+Selection Property Window | Open / close Selection Property Window
+Log window | Open / close Log window
+Additional View Toolbar | Show / hide Additional View Toolbar 
+Tools toolbar | Show / hide Tools toolbar 
+Minimap window | Open / close Minimap window
+Tools Window | Open / close Tools Window 
