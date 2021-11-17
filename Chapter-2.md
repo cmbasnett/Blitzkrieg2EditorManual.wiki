@@ -96,3 +96,16 @@ Additional View Toolbar | Show / hide Additional View Toolbar
 Tools toolbar | Show / hide Tools toolbar 
 Minimap window | Open / close Minimap window
 Tools Window | Open / close Tools Window 
+
+## Menu Map commands
+[[/images/image-009.png]]
+Name | Description
+---|---
+Reset Camera | Return the camera (the angle, height and orientation) to the standard position over the map. Update Roads, Cliffs, Rivers – Allows to solve the problem of showing the vector objects on the map with compulsory re-render. 
+Fit to AI Grid | When placing Map objects (except units), “stick” to the mesh point (Grid) in the mode AI Tile. This option is necessary when placing buildings and other objects on the map, which can be obstacles for the units on their way. If this option is off – the objects can be moved on the map by pixel.
+Rotate Multiple To 90 Degree | When orienting the map objects (except units) they rotate by 90 degrees.
+Draw shoot areas | Show unit’s fire range and area
+Draw AI Map | Show units’ borders as they are recognized by AI. As the complicated geometry of the objects in the game, AI recognizes them not by the form of the object, but by the special form, shown especially for AI.
+Draw Passability | show the parts of the terrain impassable for the ground units
+Show Grid | Show grid (the grid tile modes can be set)  
+View filter | Open the filters’ setting window
