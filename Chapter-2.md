@@ -109,3 +109,16 @@ Draw AI Map | Show units’ borders as they are recognized by AI. As the complic
 Draw Passability | show the parts of the terrain impassable for the ground units
 Show Grid | Show grid (the grid tile modes can be set)  
 View filter | Open the filters’ setting window
+
+
+## Menu Tools commands
+[[/images/image-010.png]]
+Name | Description
+---|---
+Regenerate Terrain | Allows to solve the problem of showing the heights on the map with compulsory re-render.
+Customize | Customize toolbars.
+
+## Objects Properties
+The command “Show the selected object properties” (equivalent to pressing the key Enter) is available only in the toolbar and marked with the icon shown. 
+
+[[/images/image-011.png]]
