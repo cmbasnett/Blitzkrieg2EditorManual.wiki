@@ -572,7 +572,7 @@ In the opened window it is necessary to choose the zone type. By default the new
 
 In the following line set the zone’s significance coefficient. This coefficient will be basic for estimation of the total cost of the forces, which General should bring to this zone. If the zone’s significance coefficient is not set (i.e. equal to `0`), the AI General will direct its forces to this zone only in the case when the enemy’s forces are detected.
 
-[[/images/image-139.png]]
+[[/images/image-139.jpg]]
 
 After pressing OK this zone must becomes green on the map surface.
 
@@ -586,7 +586,7 @@ These positions do not restrict the quantity of AI General’s units, which can 
 
 To assign a position right-click within the existing attention zone. You will also be able to define direction, in which the AI General’s unit, occupied this position, will be oriented.
 
-[[/images/image-141.png]]
+[[/images/image-141.jpg]]
 
 Reserve zones differ from attention zones by three things: AI General reacts at the presence in the reserve zones enemy’s forces in the same way as at the other map squares; for reserve zones significance coefficient is not considered and the color of the zone on the map surface is yellow.
 
@@ -602,4 +602,4 @@ The possibility not to transfer units for the AI General’s command is set for 
  
 After completing all operations on setting and assigning attention and reserve zones the AI General’s list of the zones will be as follows:
 
-[[/images/image-142.png]]
+[[/images/image-142.jpg]]
