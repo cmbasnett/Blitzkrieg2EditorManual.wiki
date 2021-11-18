@@ -515,6 +515,8 @@ All operations of placing units on the map and assigning `ScriptId` to them must
 
 To add script group to the list of General’s mobile reinforcements press the button **Add** to the right of `mobileScriptIDs` in the upper part of the tab **AI general**.
 
+[[/images/image-137.png]]
+
 In the opened window Mobile Reinforcements enter `ScriptID` of the corresponding unit or the script group.
 
 The line with the sequence number of mobile reinforcements transferred to General appears in the list of mobile reinforcements.
@@ -552,11 +554,11 @@ The whole process of assigning and setting attention zones is divided into four 
 
 ## Placing attention zone on the map
 
-[[/images/image-137.png]]
+[[/images/image-138.png]]
 
 To place AI General’s attention zone on the map in the bottom part of AI General tab press the button Add to the right of the heading Parcels.
 
-[[/images/image-137.png]]
+[[/images/image-139.jpg]]
 
 The red contour of the future zone will appear on the map automatically, provided with two guiding points – in the center and on the border. With the help of them it is possible to move and change the size of the attention zone as during placing units or other objects on the map.
 
@@ -566,17 +568,17 @@ After placing the zone on the map it is necessary to define its type. Zones with
 
 For that, double left-click on the corresponding line in the column `Type`.
 
-[[/images/image-138.png]]
+[[/images/image-140.png]]
 
 In the opened window it is necessary to choose the zone type. By default the new zones are defined as unknown. All zones of this type are not identified or processed by AI General. For defining AI General’s attention zone choose zone type defense. 
 
 In the following line set the zone’s significance coefficient. This coefficient will be basic for estimation of the total cost of the forces, which General should bring to this zone. If the zone’s significance coefficient is not set (i.e. equal to `0`), the AI General will direct its forces to this zone only in the case when the enemy’s forces are detected.
 
-[[/images/image-139.jpg]]
+[[/images/image-141.jpg]]
 
 After pressing OK this zone must becomes green on the map surface.
 
-[[/images/image-140.png]]
+[[/images/image-142.jpg]]
 
 ## Assigning preferable positions within the zone
 
@@ -586,7 +588,7 @@ These positions do not restrict the quantity of AI General’s units, which can 
 
 To assign a position right-click within the existing attention zone. You will also be able to define direction, in which the AI General’s unit, occupied this position, will be oriented.
 
-[[/images/image-141.jpg]]
+[[/images/image-143.jpg]]
 
 Reserve zones differ from attention zones by three things: AI General reacts at the presence in the reserve zones enemy’s forces in the same way as at the other map squares; for reserve zones significance coefficient is not considered and the color of the zone on the map surface is yellow.
 
@@ -602,4 +604,4 @@ The possibility not to transfer units for the AI General’s command is set for 
  
 After completing all operations on setting and assigning attention and reserve zones the AI General’s list of the zones will be as follows:
 
-[[/images/image-142.jpg]]
+[[/images/image-144.png]]
