@@ -605,3 +605,137 @@ The possibility not to transfer units for the AI General’s command is set for 
 After completing all operations on setting and assigning attention and reserve zones the AI General’s list of the zones will be as follows:
 
 [[/images/image-144.png]]
+
+The colums are:
+
+Column | Description
+# | Zone number
+Points | The number of unit positions in this zone
+Position | Zone coordinates on the map
+Importance | Zone value (the total cost of the units, which will be counted by AI General – how many units to send here)
+Type | Zone type (DEFENSE, REINFORCE or UNKNOWN)
+
+# Making script
+
+Script and writing it is the invisible part of an iceberg when working on missions for a single player  game. All you want to see in missions as events, sides’ actions, objectives, given to the user, or even the victory or defeat is described with the script.
+
+> Important Note: For creating a multiplayer map scripting is NOT needed.
+
+Using script in B2 editor you can do practically everything – place / remove the objects, plan attacks and different events on the map, define the victory and defeat conditions and the so called triggers – events launching the chain of the other events.
+
+As compared to writing script for B1, when all work, in fact, was done in the text file, B2 editor has the special script editor, which makes scripting missions easier – the new editor highlights script syntax, reports on the function having been typed incorrectly and displays the list of functions available after typing several first letters.
+
+> Important Note: All script functions are case sensitive.
+
+B2 scripts are based on the modified language [LUA](www.lua.org). So, if you already know this language, writing scripts for B2 will be much easier.
+
+> Important Note: This manual cannot cover all information on scripting for B2, so only the main information is represented in it. To learn more – visit the Blitzkrieg 2 official site and forum.
+
+# Writing and editing the script
+
+[[/images/image-145.png]]
+
+To run the script editor and start writing a script for your mission, find the line `ScriptFileRef` in map properties (`MapInfo`).
+
+Create a new script or open one of the ready ones (as a template).
+
+[[/images/image-146.png]]
+
+The script editor with the script loaded looks like this.
+
+All further information on scripting missions you can find in Appendix -  Script Functions or at the official forum of the game.
+
+# Script Areas
+
+When creating single player missions script areas are used almost in all cases when scripting events and objectives of the user.
+
+## Creating script areas
+
+[[/images/image-147.png]]
+
+To create a script area, open the tab **Script Areas** in the section **Script** on the Tools toolbar.
+
+Choose the area type – a _circle_ or the _rectangle_.
+ 
+Left-click on the map to mark the center of the future script area (a little red circle will be displayed on this place).
+
+After that set the radius (if the type of the marked area is a circle) or the distance from the center to the corner or the area (if it is a rectangle).
+
+[[/images/image-148.png]]
+
+Two red circles will be displayed on the map, connected with a line, and you will be offered to give a name to the new area.
+
+[[/images/image-149.png]]
+
+You can give a name to this area both in figures and in letters. At that, if you are creating several script areas, you should give them unique names to use them when scripting missions.
+
+After creating a script area its name and type is displayed in the list in the same tab.
+
+There are two buttons above the list, **Delete** and **Select**. Using them you can delete an area from the list or find it on the map quickly.
+
+## Moving the area and changing its sizes
+
+After placing the area it can be moved as any other object on the map or its sizes can be changed.
+
+You can do it with two control points in the center and border of the area.
+
+# Objectives
+
+When creating a single player map one of the key moments is giving current objectives to the user during the mission.
+
+Creating and setting the objectives, given to the user in the game, consists of the two main stages:
+
+1. Creating and setting an objective in map properties (`MapInfo`) – the parameter `Objectives`.
+2. Describing the functions of this objective in the script (`ScriptFileRef` in the map properties). 
+
+## Creating Objectives in the map properties
+
+[[/images/image-150.png]]
+
+Find the parameter `Objectives` in the map properties.
+
+[[/images/image-151.png]]
+
+Add one or two objectives.
+
+Choose the objective you will fill and left-click in the column Value of the corresponding line.
+
+[[/images/image-152.png]]
+
+Create a new objective and enter the file name, where the objective parameters will be saved.
+
+[[/images/image-153.png]]
+
+Now you should set objectives parameters. Switch to object properties. The list of the parameters to set will be displayed.
+
+### `HeaderFileRef` and `DescriptionFileRef` 
+These parameters usually specify the objective name and its description, they are filled as usual.
+
+### `BriefingFileRef`
+Not used.
+
+### `IsPrimary`
+This parameter defines if this objective is of top-priority. At present this parameter must always be `true`, as the value `false` is not used.
+
+### `MapPosition`
+To display markers, indicating the place of buildings, on the map you should add these 
+markers to the parameters group MapPosition. Add as many markers as you need. 
+
+After that you should assign coordinates to every marker, which will define its position on the map and minimap. Coordinates are typed according to the place of the object on the map or approximate coordinates of the region. To get to know the coordinates point the cursor on the place you need in the editor and the mouse cursor coordinates will be displayed in the right bottom corner of the editor – in the status bar.
+
+[[/images/image-154.png]]
+
+### `Experience`
+Using this parameter you can define how much experience the player will get after fulfilling this objective within the campaign. When creating maps for the single player game or multiplayer – it does not matter.
+
+## Describing objective functionality in the script
+
+To make the objective function it must be fully described in the script with the other available commands (For details see Appendix - Script Functions).
+
+The main functions needed for making this objective work are `GiveObjective` and `CompleteObjective`.
+
+To describe the objective functionality you often need to use either objects `ScriptID`, which are mentioned in the objective description or script zones `TextID`, set with the editor.
+
+For studying script commands and the rules of describing script events see Chapters 5-12.
+
+Making Script and Appendix - Script Function of this manual and visit the official forum of Blitzkrieg 2.
